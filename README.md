@@ -1,20 +1,20 @@
 # Trending Repos — A Month of GitHub Trending, Curated
 
-375 repositories that trended on GitHub between October 4 and December 5, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
+380 repositories that trended on GitHub between October 4 and December 6, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
 
 ## Contents
 
-- [Agent Skills & Workflows (46)](#agent-skills--workflows)
-- [Coding Agents & Computer Use (57)](#coding-agents--computer-use)
+- [Agent Skills & Workflows (47)](#agent-skills--workflows)
+- [Coding Agents & Computer Use (58)](#coding-agents--computer-use)
 - [Agent Infrastructure: Memory, RAG & Knowledge (20)](#agent-infrastructure-memory-rag--knowledge)
 - [Local AI & Model Serving (20)](#local-ai--model-serving)
 - [Voice, Audio & Video (24)](#voice-audio--video)
 - [Design & UI (17)](#design--ui)
 - [Developer Tools & Frameworks (81)](#developer-tools--frameworks)
-- [Learning & Education (20)](#learning--education)
+- [Learning & Education (21)](#learning--education)
 - [Trading & Finance (9)](#trading--finance)
 - [Security Research (18)](#security-research)
-- [Productivity, Office & Self-Hosting (27)](#productivity-office--self-hosting)
+- [Productivity, Office & Self-Hosting (29)](#productivity-office--self-hosting)
 - [Data, Scraping & Infrastructure (22)](#data-scraping--infrastructure)
 - [Robotics, Hardware & Fun (14)](#robotics-hardware--fun)
 
@@ -67,6 +67,7 @@
 
 - **[Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)** — A plugin for dsh (a DeepSeek harness) that unlocks frontier models — DeepSeek V4.1 Flash, Kimi K3 — with no login, API key, or bill, according to the repo; it doesn't explain how the free access works, so verify before relying on it. (★ 86,837)
 - **[Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill)** — Eleven free Claude skills that clone any app — reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. (★ 11,257)
+- **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** — An agent skill that turns any messy folder into an "ICM workspace" — a folder structure that acts as agent architecture, so Claude and Cursor agents work inside a plan instead of a junk drawer. (★ 6,686)
 
 ## Coding Agents & Computer Use
 
@@ -127,6 +128,7 @@
 - **[SaladDay/cc-switch-cli](https://github.com/SaladDay/cc-switch-cli)** — Cross-platform CLI assistant for Claude Code, Codex, and Gemini CLI — switch agents, manage configs, keep your CLIs in one place. (★ 5,572)
 - **[n8n-io/nod](https://github.com/n8n-io/nod)** — Open-source personal agent with its own computer: chases invoices, preps calls, cancels trials on real websites — and asks before it acts. Runs on your machine, with the model you choose. (★ 3,786)
 - **[andrewyng/openworker](https://github.com/andrewyng/openworker)** — An open framework for AI agent workers from Andrew Ng's team — the repo ships with a blank description, so read the README before judging it. (★ 20,202)
+- **[yc-software/qm](https://github.com/yc-software/qm)** — A multiplayer agent harness for teams from YC Labs — a whole team shares agents that work together in the same environment, Google Docs-style, instead of one agent per developer. (★ 16,388)
 
 ## Agent Infrastructure: Memory, RAG & Knowledge
 
@@ -331,6 +333,7 @@
 - **[DeanChensj/jiangshan-map](https://github.com/DeanChensj/jiangshan-map)** — Interactive historical atlas of China across 18 dynasties — 198 territory snapshots from 403 BCE to today, with ancient-to-modern place genealogy and classical poetry routes. (★ 6,504)
 - **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** — Minimal, educational LLM pipeline — train a 64M-parameter language model from scratch in about 2 hours on ordinary hardware. (★ 65,693)
 - **[Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao)** — A guided path to a self-taught computer science education — courses, books, and resources in Portuguese, built for Brazilian learners. (★ 21,213)
+- **[anthropics/formal-math](https://github.com/anthropics/formal-math)** — Anthropic's official repository of formal mathematics in Lean — proofs a computer can verify, the infrastructure behind AI doing rigorous, verifiable math instead of guessing. (★ 2,082)
 
 ## Trading & Finance
 
@@ -396,6 +399,8 @@
 - **[croffasia/itsaplan](https://github.com/croffasia/itsaplan)** — Open-source, self-hosted alternative to Linear and Plane — project management and issue tracking where teams and AI agents work side by side. (★ 2,601)
 - **[odoo/odoo](https://github.com/odoo/odoo)** — Suite of open-source business apps: CRM, sales, inventory, accounting, HR, and more — the ERP that grows with your business. (★ 56,118)
 - **[chrisryugj/kordoc](https://github.com/chrisryugj/kordoc)** — Lets AI read and write Korean official documents — HWP, PDF, and scans to Markdown, and back — as a library, a CLI, and an MCP server. (★ 3,211)
+- **[ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)** — A self-hostable CRM built around WhatsApp — shared team inbox, contacts, sales pipelines and no-code automations on Next.js and Supabase, no SaaS subscription. (★ 3,422)
+- **[kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)** — A lightweight cross-platform remote desktop with a web client — control another machine from any browser over WebRTC, a lighter open alternative to TeamViewer and RustDesk. No license stated, so check before reusing. (★ 11,968)
 
 ## Data, Scraping & Infrastructure
 
