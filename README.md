@@ -1,21 +1,21 @@
 # Trending Repos — A Month of GitHub Trending, Curated
 
-380 repositories that trended on GitHub between October 4 and December 6, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
+394 repositories that trended on GitHub between October 4 and December 8, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
 
 ## Contents
 
-- [Agent Skills & Workflows (47)](#agent-skills--workflows)
-- [Coding Agents & Computer Use (58)](#coding-agents--computer-use)
+- [Agent Skills & Workflows (48)](#agent-skills--workflows)
+- [Coding Agents & Computer Use (59)](#coding-agents--computer-use)
 - [Agent Infrastructure: Memory, RAG & Knowledge (20)](#agent-infrastructure-memory-rag--knowledge)
-- [Local AI & Model Serving (20)](#local-ai--model-serving)
+- [Local AI & Model Serving (22)](#local-ai--model-serving)
 - [Voice, Audio & Video (24)](#voice-audio--video)
 - [Design & UI (17)](#design--ui)
-- [Developer Tools & Frameworks (81)](#developer-tools--frameworks)
-- [Learning & Education (21)](#learning--education)
+- [Developer Tools & Frameworks (82)](#developer-tools--frameworks)
+- [Learning & Education (23)](#learning--education)
 - [Trading & Finance (9)](#trading--finance)
-- [Security Research (18)](#security-research)
-- [Productivity, Office & Self-Hosting (29)](#productivity-office--self-hosting)
-- [Data, Scraping & Infrastructure (22)](#data-scraping--infrastructure)
+- [Security Research (19)](#security-research)
+- [Productivity, Office & Self-Hosting (30)](#productivity-office--self-hosting)
+- [Data, Scraping & Infrastructure (27)](#data-scraping--infrastructure)
 - [Robotics, Hardware & Fun (14)](#robotics-hardware--fun)
 
 ## Agent Skills & Workflows
@@ -68,6 +68,7 @@
 - **[Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)** — A plugin for dsh (a DeepSeek harness) that unlocks frontier models — DeepSeek V4.1 Flash, Kimi K3 — with no login, API key, or bill, according to the repo; it doesn't explain how the free access works, so verify before relying on it. (★ 86,837)
 - **[Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill)** — Eleven free Claude skills that clone any app — reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. (★ 11,257)
 - **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** — An agent skill that turns any messy folder into an "ICM workspace" — a folder structure that acts as agent architecture, so Claude and Cursor agents work inside a plan instead of a junk drawer. (★ 6,686)
+- **[tt-a1i/archify](https://github.com/tt-a1i/archify)** — An agent skill that turns any idea, plan, or codebase into an interactive diagram — 10 diagram types, Architecture Diagnosis, Story videos, and PR walkthroughs, for Claude Code, Codex, Cursor, and more. (★ 104,918)
 
 ## Coding Agents & Computer Use
 
@@ -129,6 +130,7 @@
 - **[n8n-io/nod](https://github.com/n8n-io/nod)** — Open-source personal agent with its own computer: chases invoices, preps calls, cancels trials on real websites — and asks before it acts. Runs on your machine, with the model you choose. (★ 3,786)
 - **[andrewyng/openworker](https://github.com/andrewyng/openworker)** — An open framework for AI agent workers from Andrew Ng's team — the repo ships with a blank description, so read the README before judging it. (★ 20,202)
 - **[yc-software/qm](https://github.com/yc-software/qm)** — A multiplayer agent harness for teams from YC Labs — a whole team shares agents that work together in the same environment, Google Docs-style, instead of one agent per developer. (★ 16,388)
+- **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** — Turns any website into a CLI and lets your AI agent use your logged-in browser — the agent acts on sites you're already signed into through Playwright, without you handing over credentials. (★ 31,973)
 
 ## Agent Infrastructure: Memory, RAG & Knowledge
 
@@ -176,6 +178,8 @@
 - **[jundot/omlx](https://github.com/jundot/omlx)** — An LLM inference server for Apple Silicon, managed from the menu bar — continuous batching and SSD caching, served over an OpenAI-compatible API so your coding agents can point at a local model. (★ 24,327)
 - **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — A local UI to run and train LLMs and diffusion models — GGUF, MLX, Qwen 4, DeepSeek V4.1, FLUX and more, fine-tuning and inference on your own hardware. (★ 80,988)
 - **[Niko1221/Strata](https://github.com/Niko1221/Strata)** — An inference engine that runs big AI models on any consumer hardware — one-click install for Windows, Linux, and Mac, across Intel, AMD, Nvidia, and Apple chips. (★ 51,514)
+- **[jesdga95/basalt](https://github.com/jesdga95/basalt)** — Local inference engine optimized for NVIDIA Blackwell — runs large models on the newest consumer GPUs, squeezing performance out of the hardware you already own. (★ 3,804)
+- **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** — Open-source inference engine that spreads models across GPU, RAM, and SSD so they run on everyday Macs and PCs — Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. (★ 11,071)
 
 ## Voice, Audio & Video
 
@@ -309,6 +313,7 @@
 - **[Seafoam-Labs/Shelly-ALPM](https://github.com/Seafoam-Labs/Shelly-ALPM)** — A graphical package manager for Arch Linux — Pacman with a GTK4 face, for Arch, CachyOS, and Garuda users who want packages without the terminal. (★ 1,308)
 - **[natecraddock/ziglua](https://github.com/natecraddock/ziglua)** — Zig bindings for the Lua C API — lets Zig programs embed Lua scripting without writing the C bindings by hand. (★ 554)
 - **[ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS)** — A lightweight, LXC-like container runtime for Android — runs full Linux distributions natively, with zero performance penalty. (★ 2,906)
+- **[prettier/prettier](https://github.com/prettier/prettier)** — An opinionated code formatter for JavaScript, TypeScript, CSS, HTML, Markdown, YAML and more — messy code in, one consistent style out. (★ 52,548)
 
 ## Learning & Education
 
@@ -334,6 +339,8 @@
 - **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** — Minimal, educational LLM pipeline — train a 64M-parameter language model from scratch in about 2 hours on ordinary hardware. (★ 65,693)
 - **[Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao)** — A guided path to a self-taught computer science education — courses, books, and resources in Portuguese, built for Brazilian learners. (★ 21,213)
 - **[anthropics/formal-math](https://github.com/anthropics/formal-math)** — Anthropic's official repository of formal mathematics in Lean — proofs a computer can verify, the infrastructure behind AI doing rigorous, verifiable math instead of guessing. (★ 2,082)
+- **[lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job)** — A curated list of remote jobs and resources — job boards, companies, and guides for finding remote work. No license stated. (★ 53,556)
+- **[avelino/awesome-go](https://github.com/avelino/awesome-go)** — A curated list of Go frameworks, libraries, and software — the map of the Go ecosystem. (★ 198,027)
 
 ## Trading & Finance
 
@@ -368,6 +375,7 @@
 - **[Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry)** — Cyberspace mapping and security scanning platform: subdomain enumeration, port scanning, and vulnerability scanning with distributed nodes — for systems you're authorized to test. (★ 2,708)
 - **[DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track)** — An intelligent component analysis platform — tracks your dependencies, flags known vulnerabilities, and produces a bill of materials; the OWASP-backed standard for supply-chain security. (★ 4,571)
 - **[Infisical/infisical](https://github.com/Infisical/infisical)** — An open-source platform for securing secrets, certificates, access, and AI agents — environment variables, PKI, and privileged access, with Kubernetes support. License metadata is unclear, so check the terms before using. (★ 31,117)
+- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** — An autonomous red-team agent built on LangChain and LangGraph — plans and runs penetration tests on its own, for systems you're authorized to test. (★ 8,928)
 
 ## Productivity, Office & Self-Hosting
 
@@ -401,6 +409,7 @@
 - **[chrisryugj/kordoc](https://github.com/chrisryugj/kordoc)** — Lets AI read and write Korean official documents — HWP, PDF, and scans to Markdown, and back — as a library, a CLI, and an MCP server. (★ 3,211)
 - **[ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)** — A self-hostable CRM built around WhatsApp — shared team inbox, contacts, sales pipelines and no-code automations on Next.js and Supabase, no SaaS subscription. (★ 3,422)
 - **[kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)** — A lightweight cross-platform remote desktop with a web client — control another machine from any browser over WebRTC, a lighter open alternative to TeamViewer and RustDesk. No license stated, so check before reusing. (★ 11,968)
+- **[flectar/mail](https://github.com/flectar/mail)** — An email client built from the ground up for speed — native performance, instant startup, and about 20 MB of private memory at idle, covering email, calendar, and contacts. AGPL-3.0 licensed. (★ 2,578)
 
 ## Data, Scraping & Infrastructure
 
@@ -429,6 +438,11 @@
 - **[perspective-dev/perspective](https://github.com/perspective-dev/perspective)** — Data visualization and analytics component built for large, streaming datasets: charts, datagrids, and dashboards that stay fast as data pours in. (★ 11,793)
 - **[apache/polaris](https://github.com/apache/polaris)** — An interoperable, open-source catalog for Apache Iceberg — manages table metadata for your lakehouse so different engines can share the same tables without vendor lock-in. (★ 2,130)
 - **[apache/skywalking](https://github.com/apache/skywalking)** — An application performance monitoring system — traces requests across microservices, collects metrics and logs, and shows where your distributed system is slow or broken, with eBPF and OpenTelemetry support. (★ 25,041)
+- **[helm/helm](https://github.com/helm/helm)** — The package manager for Kubernetes — install and manage apps with charts, pre-packaged bundles of configuration, with one-command install, upgrade, and rollback. (★ 30,655)
+- **[fluxcd/flux2](https://github.com/fluxcd/flux2)** — A GitOps continuous delivery tool for Kubernetes — watches your Git repository and automatically syncs your cluster to match it. (★ 8,610)
+- **[elastic/elasticsearch](https://github.com/elastic/elasticsearch)** — A distributed search and analytics engine — feed it documents, logs, or product data and it answers complex queries in milliseconds. Ships under Elastic's own license, not a standard open-source license, so check the terms before building on it. (★ 79,016)
+- **[rancher/rancher](https://github.com/rancher/rancher)** — A complete container management platform — create, manage, and monitor Kubernetes clusters across your own servers and multiple clouds from one dashboard. (★ 26,146)
+- **[goharbor/harbor](https://github.com/goharbor/harbor)** — A self-hosted container registry — a private Docker Hub with vulnerability scanning, role-based access, image signing, and policies that block unsafe images from deploying. (★ 29,908)
 
 ## Robotics, Hardware & Fun
 
