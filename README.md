@@ -1,21 +1,21 @@
 # Trending Repos — A Month of GitHub Trending, Curated
 
-394 repositories that trended on GitHub between October 4 and December 8, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
+405 repositories that trended on GitHub between October 4 and December 10, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
 
 ## Contents
 
-- [Agent Skills & Workflows (48)](#agent-skills--workflows)
-- [Coding Agents & Computer Use (59)](#coding-agents--computer-use)
-- [Agent Infrastructure: Memory, RAG & Knowledge (20)](#agent-infrastructure-memory-rag--knowledge)
-- [Local AI & Model Serving (22)](#local-ai--model-serving)
+- [Agent Skills & Workflows (49)](#agent-skills--workflows)
+- [Coding Agents & Computer Use (62)](#coding-agents--computer-use)
+- [Agent Infrastructure: Memory, RAG & Knowledge (22)](#agent-infrastructure-memory-rag--knowledge)
+- [Local AI & Model Serving (23)](#local-ai--model-serving)
 - [Voice, Audio & Video (24)](#voice-audio--video)
 - [Design & UI (17)](#design--ui)
-- [Developer Tools & Frameworks (82)](#developer-tools--frameworks)
-- [Learning & Education (23)](#learning--education)
+- [Developer Tools & Frameworks (83)](#developer-tools--frameworks)
+- [Learning & Education (24)](#learning--education)
 - [Trading & Finance (9)](#trading--finance)
 - [Security Research (19)](#security-research)
-- [Productivity, Office & Self-Hosting (30)](#productivity-office--self-hosting)
-- [Data, Scraping & Infrastructure (27)](#data-scraping--infrastructure)
+- [Productivity, Office & Self-Hosting (31)](#productivity-office--self-hosting)
+- [Data, Scraping & Infrastructure (28)](#data-scraping--infrastructure)
 - [Robotics, Hardware & Fun (14)](#robotics-hardware--fun)
 
 ## Agent Skills & Workflows
@@ -69,6 +69,7 @@
 - **[Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill)** — Eleven free Claude skills that clone any app — reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. (★ 11,257)
 - **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** — An agent skill that turns any messy folder into an "ICM workspace" — a folder structure that acts as agent architecture, so Claude and Cursor agents work inside a plan instead of a junk drawer. (★ 6,686)
 - **[tt-a1i/archify](https://github.com/tt-a1i/archify)** — An agent skill that turns any idea, plan, or codebase into an interactive diagram — 10 diagram types, Architecture Diagnosis, Story videos, and PR walkthroughs, for Claude Code, Codex, Cursor, and more. (★ 104,918)
+- **[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)** — Salesforce's curated collection of agent skills for building applications — Apex, Flow, LWC, SOQL, Agentforce, Data Cloud, and OmniStudio. (★ 1,248)
 
 ## Coding Agents & Computer Use
 
@@ -131,6 +132,9 @@
 - **[andrewyng/openworker](https://github.com/andrewyng/openworker)** — An open framework for AI agent workers from Andrew Ng's team — the repo ships with a blank description, so read the README before judging it. (★ 20,202)
 - **[yc-software/qm](https://github.com/yc-software/qm)** — A multiplayer agent harness for teams from YC Labs — a whole team shares agents that work together in the same environment, Google Docs-style, instead of one agent per developer. (★ 16,388)
 - **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** — Turns any website into a CLI and lets your AI agent use your logged-in browser — the agent acts on sites you're already signed into through Playwright, without you handing over credentials. (★ 31,973)
+- **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** — Production-grade platform for building agentic IM bots — one bot across Discord, Slack, Telegram, WeChat and more, with agent and knowledge-base orchestration and a plugin system. (★ 20,320)
+- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** — Open-source agent from Nous Research — "the agent that grows with you" — works across Claude, ChatGPT, Codex, and more, with skills, plugins, memory providers, and tools. (★ 269,912)
+- **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** — Coding agent from MiniMax AI, built to deliver intelligence under cost and attention constraints — it does the coding-agent job while keeping token usage and context in check. (★ 2,814)
 
 ## Agent Infrastructure: Memory, RAG & Knowledge
 
@@ -155,6 +159,9 @@
 - **[gastownhall/beads](https://github.com/gastownhall/beads)** — A memory upgrade for your coding agent: persistent memory across sessions, so it remembers your project, your decisions, and your context. (★ 28,993)
 - **[antflydb/antfly](https://github.com/antflydb/antfly)** — A database for semantic search and RAG — stores embeddings, retrieves the right context for your LLM, and scales automatically, with multimodal support. (★ 534)
 - **[figma/mcp-server-guide](https://github.com/figma/mcp-server-guide)** — Figma's official guide to its MCP server — the entry point for letting AI agents read and work with your Figma designs through the Model Context Protocol. No license stated. (★ 2,300)
+- **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** — Agent memory that learns — it remembers what your agents did, what worked and what didn't, so they get better over time instead of starting fresh every session. (★ 66,971)
+- **[Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon)** — Cross-harness, self-improving memory layer for AI agents — works across Claude Code, Codex, Cursor and other harnesses, so agents share memory no matter which tool they run in. (★ 4,295)
+
 ## Local AI & Model Serving
 
 - **[open-webui/open-webui](https://github.com/open-webui/open-webui)** — User-friendly AI interface supporting Ollama, OpenAI, and more. (★ 157,840)
@@ -180,6 +187,7 @@
 - **[Niko1221/Strata](https://github.com/Niko1221/Strata)** — An inference engine that runs big AI models on any consumer hardware — one-click install for Windows, Linux, and Mac, across Intel, AMD, Nvidia, and Apple chips. (★ 51,514)
 - **[jesdga95/basalt](https://github.com/jesdga95/basalt)** — Local inference engine optimized for NVIDIA Blackwell — runs large models on the newest consumer GPUs, squeezing performance out of the hardware you already own. (★ 3,804)
 - **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** — Open-source inference engine that spreads models across GPU, RAM, and SSD so they run on everyday Macs and PCs — Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. (★ 11,071)
+- **[PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)** — All-in-one local AI studio for the desktop — chat, image and video generation, and a coding agent in one free app, no Docker, no terminal, no cloud. AGPL-3.0 licensed. (★ 5,820)
 
 ## Voice, Audio & Video
 
@@ -314,6 +322,7 @@
 - **[natecraddock/ziglua](https://github.com/natecraddock/ziglua)** — Zig bindings for the Lua C API — lets Zig programs embed Lua scripting without writing the C bindings by hand. (★ 554)
 - **[ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS)** — A lightweight, LXC-like container runtime for Android — runs full Linux distributions natively, with zero performance penalty. (★ 2,906)
 - **[prettier/prettier](https://github.com/prettier/prettier)** — An opinionated code formatter for JavaScript, TypeScript, CSS, HTML, Markdown, YAML and more — messy code in, one consistent style out. (★ 52,548)
+- **[zed-industries/gpui](https://github.com/zed-industries/gpui)** — GPU-accelerated, open-source UI framework for Rust — the framework behind Zed, the fast code editor — now standalone for building desktop, mobile, or web UIs. (★ 4,086)
 
 ## Learning & Education
 
@@ -341,6 +350,7 @@
 - **[anthropics/formal-math](https://github.com/anthropics/formal-math)** — Anthropic's official repository of formal mathematics in Lean — proofs a computer can verify, the infrastructure behind AI doing rigorous, verifiable math instead of guessing. (★ 2,082)
 - **[lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job)** — A curated list of remote jobs and resources — job boards, companies, and guides for finding remote work. No license stated. (★ 53,556)
 - **[avelino/awesome-go](https://github.com/avelino/awesome-go)** — A curated list of Go frameworks, libraries, and software — the map of the Go ecosystem. (★ 198,027)
+- **[XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)** — Collection of AI side-hustle ideas — how to use AI for gigs, projects, and income — with an English version included. (★ 10,566)
 
 ## Trading & Finance
 
@@ -410,6 +420,7 @@
 - **[ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)** — A self-hostable CRM built around WhatsApp — shared team inbox, contacts, sales pipelines and no-code automations on Next.js and Supabase, no SaaS subscription. (★ 3,422)
 - **[kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)** — A lightweight cross-platform remote desktop with a web client — control another machine from any browser over WebRTC, a lighter open alternative to TeamViewer and RustDesk. No license stated, so check before reusing. (★ 11,968)
 - **[flectar/mail](https://github.com/flectar/mail)** — An email client built from the ground up for speed — native performance, instant startup, and about 20 MB of private memory at idle, covering email, calendar, and contacts. AGPL-3.0 licensed. (★ 2,578)
+- **[ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)** — Open-source outreach platform that runs on your Claude or ChatGPT plan — finds companies and decision makers, verifies emails, writes personal cold email, sends it, and handles replies. AGPL-3.0 licensed. (★ 9,404)
 
 ## Data, Scraping & Infrastructure
 
@@ -443,6 +454,7 @@
 - **[elastic/elasticsearch](https://github.com/elastic/elasticsearch)** — A distributed search and analytics engine — feed it documents, logs, or product data and it answers complex queries in milliseconds. Ships under Elastic's own license, not a standard open-source license, so check the terms before building on it. (★ 79,016)
 - **[rancher/rancher](https://github.com/rancher/rancher)** — A complete container management platform — create, manage, and monitor Kubernetes clusters across your own servers and multiple clouds from one dashboard. (★ 26,146)
 - **[goharbor/harbor](https://github.com/goharbor/harbor)** — A self-hosted container registry — a private Docker Hub with vulnerability scanning, role-based access, image signing, and policies that block unsafe images from deploying. (★ 29,908)
+- **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk, all in one place. AGPL-3.0 licensed. (★ 92,023)
 
 ## Robotics, Hardware & Fun
 
