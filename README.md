@@ -1,14 +1,14 @@
 # Trending Repos — A Month of GitHub Trending, Curated
 
-405 repositories that trended on GitHub between October 4 and December 10, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
+410 repositories that trended on GitHub between October 4 and December 11, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
 
 ## Contents
 
-- [Agent Skills & Workflows (49)](#agent-skills--workflows)
-- [Coding Agents & Computer Use (62)](#coding-agents--computer-use)
-- [Agent Infrastructure: Memory, RAG & Knowledge (22)](#agent-infrastructure-memory-rag--knowledge)
+- [Agent Skills & Workflows (50)](#agent-skills--workflows)
+- [Coding Agents & Computer Use (63)](#coding-agents--computer-use)
+- [Agent Infrastructure: Memory, RAG & Knowledge (23)](#agent-infrastructure-memory-rag--knowledge)
 - [Local AI & Model Serving (23)](#local-ai--model-serving)
-- [Voice, Audio & Video (24)](#voice-audio--video)
+- [Voice, Audio & Video (25)](#voice-audio--video)
 - [Design & UI (17)](#design--ui)
 - [Developer Tools & Frameworks (83)](#developer-tools--frameworks)
 - [Learning & Education (24)](#learning--education)
@@ -16,7 +16,7 @@
 - [Security Research (19)](#security-research)
 - [Productivity, Office & Self-Hosting (31)](#productivity-office--self-hosting)
 - [Data, Scraping & Infrastructure (28)](#data-scraping--infrastructure)
-- [Robotics, Hardware & Fun (14)](#robotics-hardware--fun)
+- [Robotics, Hardware & Fun (15)](#robotics-hardware--fun)
 
 ## Agent Skills & Workflows
 
@@ -70,6 +70,7 @@
 - **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** — An agent skill that turns any messy folder into an "ICM workspace" — a folder structure that acts as agent architecture, so Claude and Cursor agents work inside a plan instead of a junk drawer. (★ 6,686)
 - **[tt-a1i/archify](https://github.com/tt-a1i/archify)** — An agent skill that turns any idea, plan, or codebase into an interactive diagram — 10 diagram types, Architecture Diagnosis, Story videos, and PR walkthroughs, for Claude Code, Codex, Cursor, and more. (★ 104,918)
 - **[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)** — Salesforce's curated collection of agent skills for building applications — Apex, Flow, LWC, SOQL, Agentforce, Data Cloud, and OmniStudio. (★ 1,248)
+- **[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)** — A collection of reusable AI agent skills — multi-model collaboration, a "leader" orchestrator, storage analysis, writing help, and more — that plug into Claude Code, Codex, and 40+ other agents. (★ 23,342)
 
 ## Coding Agents & Computer Use
 
@@ -135,6 +136,7 @@
 - **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** — Production-grade platform for building agentic IM bots — one bot across Discord, Slack, Telegram, WeChat and more, with agent and knowledge-base orchestration and a plugin system. (★ 20,320)
 - **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** — Open-source agent from Nous Research — "the agent that grows with you" — works across Claude, ChatGPT, Codex, and more, with skills, plugins, memory providers, and tools. (★ 269,912)
 - **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** — Coding agent from MiniMax AI, built to deliver intelligence under cost and attention constraints — it does the coding-agent job while keeping token usage and context in check. (★ 2,814)
+- **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** — An open-source Python framework for building multi-agent systems that run fully offline on your own computer — built for regulated teams that can't send data to outside APIs. (★ 9,941)
 
 ## Agent Infrastructure: Memory, RAG & Knowledge
 
@@ -161,6 +163,7 @@
 - **[figma/mcp-server-guide](https://github.com/figma/mcp-server-guide)** — Figma's official guide to its MCP server — the entry point for letting AI agents read and work with your Figma designs through the Model Context Protocol. No license stated. (★ 2,300)
 - **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** — Agent memory that learns — it remembers what your agents did, what worked and what didn't, so they get better over time instead of starting fresh every session. (★ 66,971)
 - **[Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon)** — Cross-harness, self-improving memory layer for AI agents — works across Claude Code, Codex, Cursor and other harnesses, so agents share memory no matter which tool they run in. (★ 4,295)
+- **[weave-os/router](https://github.com/weave-os/router)** — A model router for agentic systems — it sits between your agents and the model providers and sends every prompt to the best model for the job in under 50ms, promising 40–70% cost savings with one endpoint change. (★ 5,872)
 
 ## Local AI & Model Serving
 
@@ -215,6 +218,7 @@
 - **[FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo)** — Runs MiniMax H3 video generation locally on as little as 8 GB of VRAM — no cloud. (★ 3,629)
 - **[CroqueMr/libreelec-CB1](https://github.com/CroqueMr/libreelec-CB1)** — A LibreELEC build for home-theater PCs — Dolby Vision, HDR10+, and Blu-ray menus on x86 hardware. (★ 476)
 - **[HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay)** — Open-source previs software that runs in the browser — block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model. (★ 1,906)
+- **[dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)** — A Rust framework for rendering videos with code — motion graphics, animations, and data-driven video — a faster alternative to Remotion-style tools. (★ 6,687)
 
 ## Design & UI
 
@@ -473,6 +477,7 @@
 
 - **[zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr)** — Real-time operating system for microcontrollers — schedules tasks and manages Bluetooth and power across hundreds of boards. (★ 17,179)
 - **[carla-simulator/carla](https://github.com/carla-simulator/carla)** — Open-source simulator for autonomous driving research, built on Unreal Engine — test perception and planning in virtual cities with zero real-world risk. (★ 14,709)
+- **[PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)** — A community build planner for Path of Exile 2 — plan your character's passive tree, skills, and gear, and see the damage and defense numbers before you commit hours in-game. No license stated, so check before reusing. (★ 2,038)
 ---
 Curated from a daily GitHub trending digest (Oct–Dec 2026). Each linked repo keeps its own license. This list is free to use and share.
 
