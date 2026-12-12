@@ -1,19 +1,19 @@
 # Trending Repos — A Month of GitHub Trending, Curated
 
-410 repositories that trended on GitHub between October 4 and December 11, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
+414 repositories that trended on GitHub between October 4 and December 12, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
 
 ## Contents
 
-- [Agent Skills & Workflows (50)](#agent-skills--workflows)
+- [Agent Skills & Workflows (51)](#agent-skills--workflows)
 - [Coding Agents & Computer Use (63)](#coding-agents--computer-use)
 - [Agent Infrastructure: Memory, RAG & Knowledge (23)](#agent-infrastructure-memory-rag--knowledge)
 - [Local AI & Model Serving (23)](#local-ai--model-serving)
-- [Voice, Audio & Video (25)](#voice-audio--video)
+- [Voice, Audio & Video (26)](#voice-audio--video)
 - [Design & UI (17)](#design--ui)
-- [Developer Tools & Frameworks (83)](#developer-tools--frameworks)
+- [Developer Tools & Frameworks (84)](#developer-tools--frameworks)
 - [Learning & Education (24)](#learning--education)
 - [Trading & Finance (9)](#trading--finance)
-- [Security Research (19)](#security-research)
+- [Security Research (20)](#security-research)
 - [Productivity, Office & Self-Hosting (31)](#productivity-office--self-hosting)
 - [Data, Scraping & Infrastructure (28)](#data-scraping--infrastructure)
 - [Robotics, Hardware & Fun (15)](#robotics-hardware--fun)
@@ -71,6 +71,7 @@
 - **[tt-a1i/archify](https://github.com/tt-a1i/archify)** — An agent skill that turns any idea, plan, or codebase into an interactive diagram — 10 diagram types, Architecture Diagnosis, Story videos, and PR walkthroughs, for Claude Code, Codex, Cursor, and more. (★ 104,918)
 - **[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)** — Salesforce's curated collection of agent skills for building applications — Apex, Flow, LWC, SOQL, Agentforce, Data Cloud, and OmniStudio. (★ 1,248)
 - **[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)** — A collection of reusable AI agent skills — multi-model collaboration, a "leader" orchestrator, storage analysis, writing help, and more — that plug into Claude Code, Codex, and 40+ other agents. (★ 23,342)
+- **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** — 94 specialist Blender skills for Cursor, Claude Code, Kiro, and Codex — an MCP-powered production pipeline from blockout to engine export, so a coding agent can drive Blender like a 3D artist. (★ 7,021)
 
 ## Coding Agents & Computer Use
 
@@ -219,6 +220,7 @@
 - **[CroqueMr/libreelec-CB1](https://github.com/CroqueMr/libreelec-CB1)** — A LibreELEC build for home-theater PCs — Dolby Vision, HDR10+, and Blu-ray menus on x86 hardware. (★ 476)
 - **[HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay)** — Open-source previs software that runs in the browser — block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model. (★ 1,906)
 - **[dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)** — A Rust framework for rendering videos with code — motion graphics, animations, and data-driven video — a faster alternative to Remotion-style tools. (★ 6,687)
+- **[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)** — A toolbox of 99 ready-to-use film styles made in code for Claude Code — each style is a prompt plus a demo film, no video model needed. License is NOASSERTION, so check terms before reusing. (★ 28,734)
 
 ## Design & UI
 
@@ -327,6 +329,7 @@
 - **[ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS)** — A lightweight, LXC-like container runtime for Android — runs full Linux distributions natively, with zero performance penalty. (★ 2,906)
 - **[prettier/prettier](https://github.com/prettier/prettier)** — An opinionated code formatter for JavaScript, TypeScript, CSS, HTML, Markdown, YAML and more — messy code in, one consistent style out. (★ 52,548)
 - **[zed-industries/gpui](https://github.com/zed-industries/gpui)** — GPU-accelerated, open-source UI framework for Rust — the framework behind Zed, the fast code editor — now standalone for building desktop, mobile, or web UIs. (★ 4,086)
+- **[LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)** — A truly independent web browser with a new engine written from scratch — not built on Chromium or Firefox, giving the web a third independent engine again. (★ 71,451)
 
 ## Learning & Education
 
@@ -390,6 +393,7 @@
 - **[DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track)** — An intelligent component analysis platform — tracks your dependencies, flags known vulnerabilities, and produces a bill of materials; the OWASP-backed standard for supply-chain security. (★ 4,571)
 - **[Infisical/infisical](https://github.com/Infisical/infisical)** — An open-source platform for securing secrets, certificates, access, and AI agents — environment variables, PKI, and privileged access, with Kubernetes support. License metadata is unclear, so check the terms before using. (★ 31,117)
 - **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** — An autonomous red-team agent built on LangChain and LangGraph — plans and runs penetration tests on its own, for systems you're authorized to test. (★ 8,928)
+- **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** — An AI autonomous penetration testing system — self-hosted and model-agnostic, it plans and runs security tests and produces evidence-backed findings, for systems you are authorized to test. AGPL-3.0 licensed. (★ 38,585)
 
 ## Productivity, Office & Self-Hosting
 
