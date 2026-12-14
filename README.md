@@ -1,20 +1,20 @@
 # Trending Repos — A Month of GitHub Trending, Curated
 
-414 repositories that trended on GitHub between October 4 and December 12, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
+418 repositories that trended on GitHub between October 4 and December 13, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
 
 ## Contents
 
 - [Agent Skills & Workflows (51)](#agent-skills--workflows)
 - [Coding Agents & Computer Use (63)](#coding-agents--computer-use)
 - [Agent Infrastructure: Memory, RAG & Knowledge (23)](#agent-infrastructure-memory-rag--knowledge)
-- [Local AI & Model Serving (23)](#local-ai--model-serving)
+- [Local AI & Model Serving (24)](#local-ai--model-serving)
 - [Voice, Audio & Video (26)](#voice-audio--video)
 - [Design & UI (17)](#design--ui)
 - [Developer Tools & Frameworks (84)](#developer-tools--frameworks)
 - [Learning & Education (24)](#learning--education)
 - [Trading & Finance (9)](#trading--finance)
-- [Security Research (20)](#security-research)
-- [Productivity, Office & Self-Hosting (31)](#productivity-office--self-hosting)
+- [Security Research (22)](#security-research)
+- [Productivity, Office & Self-Hosting (32)](#productivity-office--self-hosting)
 - [Data, Scraping & Infrastructure (28)](#data-scraping--infrastructure)
 - [Robotics, Hardware & Fun (15)](#robotics-hardware--fun)
 
@@ -192,6 +192,7 @@
 - **[jesdga95/basalt](https://github.com/jesdga95/basalt)** — Local inference engine optimized for NVIDIA Blackwell — runs large models on the newest consumer GPUs, squeezing performance out of the hardware you already own. (★ 3,804)
 - **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** — Open-source inference engine that spreads models across GPU, RAM, and SSD so they run on everyday Macs and PCs — Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. (★ 11,071)
 - **[PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)** — All-in-one local AI studio for the desktop — chat, image and video generation, and a coding agent in one free app, no Docker, no terminal, no cloud. AGPL-3.0 licensed. (★ 5,820)
+- **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** — Matches hundreds of local models to your hardware with one command, so you know what actually runs on your GPU and RAM before downloading it. MIT licensed. (★ 40,006)
 
 ## Voice, Audio & Video
 
@@ -394,6 +395,8 @@
 - **[Infisical/infisical](https://github.com/Infisical/infisical)** — An open-source platform for securing secrets, certificates, access, and AI agents — environment variables, PKI, and privileged access, with Kubernetes support. License metadata is unclear, so check the terms before using. (★ 31,117)
 - **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** — An autonomous red-team agent built on LangChain and LangGraph — plans and runs penetration tests on its own, for systems you're authorized to test. (★ 8,928)
 - **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** — An AI autonomous penetration testing system — self-hosted and model-agnostic, it plans and runs security tests and produces evidence-backed findings, for systems you are authorized to test. AGPL-3.0 licensed. (★ 38,585)
+- **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** — An AI pentester for web apps and APIs that analyzes your source code, finds attack vectors, and executes real exploits to prove vulnerabilities before they reach production — for systems you are authorized to test. AGPL-3.0 licensed. (★ 53,137)
+- **[antoniaci/blackbird](https://github.com/antoniaci/blackbird)** — An OSINT tool that searches for accounts by username and email across social networks. No license stated, so check before reusing. (★ 10,590)
 
 ## Productivity, Office & Self-Hosting
 
@@ -429,6 +432,7 @@
 - **[kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)** — A lightweight cross-platform remote desktop with a web client — control another machine from any browser over WebRTC, a lighter open alternative to TeamViewer and RustDesk. No license stated, so check before reusing. (★ 11,968)
 - **[flectar/mail](https://github.com/flectar/mail)** — An email client built from the ground up for speed — native performance, instant startup, and about 20 MB of private memory at idle, covering email, calendar, and contacts. AGPL-3.0 licensed. (★ 2,578)
 - **[ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)** — Open-source outreach platform that runs on your Claude or ChatGPT plan — finds companies and decision makers, verifies emails, writes personal cold email, sends it, and handles replies. AGPL-3.0 licensed. (★ 9,404)
+- **[abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)** — A self-hosted customer support desk in a single binary — a lightweight Intercom/Zendesk alternative you run on your own server. AGPL-3.0 licensed. (★ 3,857)
 
 ## Data, Scraping & Infrastructure
 
