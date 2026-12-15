@@ -1,22 +1,22 @@
 # Trending Repos — A Month of GitHub Trending, Curated
 
-418 repositories that trended on GitHub between October 4 and December 13, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
+429 repositories that trended on GitHub between October 4 and December 15, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
 
 ## Contents
 
-- [Agent Skills & Workflows (51)](#agent-skills--workflows)
-- [Coding Agents & Computer Use (63)](#coding-agents--computer-use)
-- [Agent Infrastructure: Memory, RAG & Knowledge (23)](#agent-infrastructure-memory-rag--knowledge)
+- [Agent Skills & Workflows (54)](#agent-skills--workflows)
+- [Coding Agents & Computer Use (64)](#coding-agents--computer-use)
+- [Agent Infrastructure: Memory, RAG & Knowledge (24)](#agent-infrastructure-memory-rag--knowledge)
 - [Local AI & Model Serving (24)](#local-ai--model-serving)
 - [Voice, Audio & Video (26)](#voice-audio--video)
 - [Design & UI (17)](#design--ui)
-- [Developer Tools & Frameworks (84)](#developer-tools--frameworks)
-- [Learning & Education (24)](#learning--education)
+- [Developer Tools & Frameworks (86)](#developer-tools--frameworks)
+- [Learning & Education (25)](#learning--education)
 - [Trading & Finance (9)](#trading--finance)
 - [Security Research (22)](#security-research)
-- [Productivity, Office & Self-Hosting (32)](#productivity-office--self-hosting)
+- [Productivity, Office & Self-Hosting (34)](#productivity-office--self-hosting)
 - [Data, Scraping & Infrastructure (28)](#data-scraping--infrastructure)
-- [Robotics, Hardware & Fun (15)](#robotics-hardware--fun)
+- [Robotics, Hardware & Fun (16)](#robotics-hardware--fun)
 
 ## Agent Skills & Workflows
 
@@ -72,6 +72,9 @@
 - **[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)** — Salesforce's curated collection of agent skills for building applications — Apex, Flow, LWC, SOQL, Agentforce, Data Cloud, and OmniStudio. (★ 1,248)
 - **[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)** — A collection of reusable AI agent skills — multi-model collaboration, a "leader" orchestrator, storage analysis, writing help, and more — that plug into Claude Code, Codex, and 40+ other agents. (★ 23,342)
 - **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** — 94 specialist Blender skills for Cursor, Claude Code, Kiro, and Codex — an MCP-powered production pipeline from blockout to engine export, so a coding agent can drive Blender like a 3D artist. (★ 7,021)
+- **[openai/skills](https://github.com/openai/skills)** — OpenAI's official catalog of skills for its Codex coding agent — packaged instruction sets that teach Codex specific tasks, like an app store of workflows for your AI pair programmer. No license detected, so check before copying skills into commercial work. (★ 29,662)
+- **[openai/plugins](https://github.com/openai/plugins)** — OpenAI's official plugins repository for extending its tools — paired with openai/skills, the other half of the Codex ecosystem taking shape. No license detected, so check terms before copying. (★ 8,913)
+- **[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)** — Professional Blender 5.3 workflows as agent skills for Claude Code, Codex, Gemini CLI, Copilot, and Cursor — modeling, UVs, PBR, baking, rigging, animation, export, and QA. MIT licensed. (★ 6,231)
 
 ## Coding Agents & Computer Use
 
@@ -138,6 +141,7 @@
 - **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** — Open-source agent from Nous Research — "the agent that grows with you" — works across Claude, ChatGPT, Codex, and more, with skills, plugins, memory providers, and tools. (★ 269,912)
 - **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** — Coding agent from MiniMax AI, built to deliver intelligence under cost and attention constraints — it does the coding-agent job while keeping token usage and context in check. (★ 2,814)
 - **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** — An open-source Python framework for building multi-agent systems that run fully offline on your own computer — built for regulated teams that can't send data to outside APIs. (★ 9,941)
+- **[oraios/serena](https://github.com/oraios/serena)** — An MCP toolkit that gives coding agents semantic code retrieval and editing — the IDE for your agent, so it understands the codebase instead of reading files blindly. License reported as NOASSERTION, so check terms before building on it. (★ 32,259)
 
 ## Agent Infrastructure: Memory, RAG & Knowledge
 
@@ -165,6 +169,7 @@
 - **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** — Agent memory that learns — it remembers what your agents did, what worked and what didn't, so they get better over time instead of starting fresh every session. (★ 66,971)
 - **[Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon)** — Cross-harness, self-improving memory layer for AI agents — works across Claude Code, Codex, Cursor and other harnesses, so agents share memory no matter which tool they run in. (★ 4,295)
 - **[weave-os/router](https://github.com/weave-os/router)** — A model router for agentic systems — it sits between your agents and the model providers and sends every prompt to the best model for the job in under 50ms, promising 40–70% cost savings with one endpoint change. (★ 5,872)
+- **[vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)** — Zero-cloud local memory for 53 coding agents — indexes session logs on disk with sub-millisecond search, so your agents remember and nothing leaves your machine. MIT licensed. (★ 1,903)
 
 ## Local AI & Model Serving
 
@@ -331,6 +336,8 @@
 - **[prettier/prettier](https://github.com/prettier/prettier)** — An opinionated code formatter for JavaScript, TypeScript, CSS, HTML, Markdown, YAML and more — messy code in, one consistent style out. (★ 52,548)
 - **[zed-industries/gpui](https://github.com/zed-industries/gpui)** — GPU-accelerated, open-source UI framework for Rust — the framework behind Zed, the fast code editor — now standalone for building desktop, mobile, or web UIs. (★ 4,086)
 - **[LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)** — A truly independent web browser with a new engine written from scratch — not built on Chromium or Firefox, giving the web a third independent engine again. (★ 71,451)
+- **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** — Mirror and control an Android phone from your computer over USB or Wi-Fi, with mouse and keyboard and no app to install on the phone — the best-in-class tool for demos and recording. Apache-2.0 licensed. (★ 157,498)
+- **[longbridge/gpui-kit](https://github.com/longbridge/gpui-kit)** — Rust GUI components for cross-platform desktop apps, built on GPUI, the GPU-accelerated UI framework from the Zed team — the component library GPUI was missing. License reported as NOASSERTION, so check terms before building on it. (★ 22,904)
 
 ## Learning & Education
 
@@ -359,6 +366,7 @@
 - **[lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job)** — A curated list of remote jobs and resources — job boards, companies, and guides for finding remote work. No license stated. (★ 53,556)
 - **[avelino/awesome-go](https://github.com/avelino/awesome-go)** — A curated list of Go frameworks, libraries, and software — the map of the Go ecosystem. (★ 198,027)
 - **[XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)** — Collection of AI side-hustle ideas — how to use AI for gigs, projects, and income — with an English version included. (★ 10,566)
+- **[openai/openai-cookbook](https://github.com/openai/openai-cookbook)** — OpenAI's official recipe book for its API — runnable notebook examples you copy, run, and adapt instead of starting from abstract docs. MIT licensed. (★ 77,956)
 
 ## Trading & Finance
 
@@ -433,6 +441,8 @@
 - **[flectar/mail](https://github.com/flectar/mail)** — An email client built from the ground up for speed — native performance, instant startup, and about 20 MB of private memory at idle, covering email, calendar, and contacts. AGPL-3.0 licensed. (★ 2,578)
 - **[ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)** — Open-source outreach platform that runs on your Claude or ChatGPT plan — finds companies and decision makers, verifies emails, writes personal cold email, sends it, and handles replies. AGPL-3.0 licensed. (★ 9,404)
 - **[abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)** — A self-hosted customer support desk in a single binary — a lightweight Intercom/Zendesk alternative you run on your own server. AGPL-3.0 licensed. (★ 3,857)
+- **[qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)** — The long-standing free, ad-free BitTorrent client — a clean peer-to-peer downloader with no bundled junk, still actively maintained 14 years in. License reported as NOASSERTION via the API, so verify the repo's terms before redistributing. (★ 42,491)
+- **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** — A fast, native Microsoft Teams chat client written in Rust with GPUI — the same Teams conversations without the heavy Electron app. MIT licensed. (★ 1,492)
 
 ## Data, Scraping & Infrastructure
 
@@ -486,6 +496,7 @@
 - **[zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr)** — Real-time operating system for microcontrollers — schedules tasks and manages Bluetooth and power across hundreds of boards. (★ 17,179)
 - **[carla-simulator/carla](https://github.com/carla-simulator/carla)** — Open-source simulator for autonomous driving research, built on Unreal Engine — test perception and planning in virtual cities with zero real-world risk. (★ 14,709)
 - **[PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)** — A community build planner for Path of Exile 2 — plan your character's passive tree, skills, and gear, and see the damage and defense numbers before you commit hours in-game. No license stated, so check before reusing. (★ 2,038)
+- **[horizon-rust/horizon](https://github.com/horizon-rust/horizon)** — Minecraft reimplemented from scratch in Rust on a modern Vulkan/wgpu engine — the same blocky voxel world, rebuilt off Java, and already at 12k stars in about two months. License unclear (NOASSERTION), so check terms before reusing code. (★ 12,317)
 ---
 Curated from a daily GitHub trending digest (Oct–Dec 2026). Each linked repo keeps its own license. This list is free to use and share.
 
