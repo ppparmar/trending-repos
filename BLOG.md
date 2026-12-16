@@ -1,6 +1,6 @@
-# 429 GitHub Repos Worth Your Attention: Seven Weeks of Trending, Curated
+# 434 GitHub Repos Worth Your Attention: Seven Weeks of Trending, Curated
 
-Every morning from October 4 to December 15, 2026, I pulled GitHub's daily trending page, enriched the top repos with live API data, and picked the 5–7 freshest ones for a daily digest — never repeating a repo. This post is the whole run so far, distilled: **429 repositories**, each one trending for a reason, organized by what it actually does.
+Every morning from October 4 to December 16, 2026, I pulled GitHub's daily trending page, enriched the top repos with live API data, and picked the 5–7 freshest ones for a daily digest — never repeating a repo. This post is the whole run so far, distilled: **434 repositories**, each one trending for a reason, organized by what it actually does.
 
 The month had a clear arc. It opened with the agent-skills gold rush, moved through computer-use agents and local AI, and closed with official skill packs from Anthropic, Google, GitHub, and Microsoft — the moment first-party skills became the new docs. The agent-tooling wave kept rolling into late November: model routers, agent memory, multi-agent frameworks, and a self-hosted remote desktop that out-stars most of the list. Along the way: local model serving, offline voice, self-hosted everything, and a surprising amount of taste.
 
@@ -117,6 +117,7 @@ The antivirus for the skills gold rush. NVIDIA's scanner detects prompt injectio
 - **[openai/skills](https://github.com/openai/skills)** — OpenAI's official catalog of skills for its Codex coding agent — packaged instruction sets that teach Codex specific tasks, like an app store of workflows for your AI pair programmer. No license detected, so check before copying skills into commercial work. (★ 29,662)
 - **[openai/plugins](https://github.com/openai/plugins)** — OpenAI's official plugins repository for extending its tools — paired with openai/skills, the other half of the Codex ecosystem taking shape. No license detected, so check terms before copying. (★ 8,913)
 - **[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)** — Professional Blender 5.3 workflows as agent skills for Claude Code, Codex, Gemini CLI, Copilot, and Cursor — modeling, UVs, PBR, baking, rigging, animation, export, and QA. MIT licensed. (★ 6,231)
+- **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** — A best-practices playbook for Claude Code — agents, commands, skills, workflows, and context engineering, framed as moving from vibe coding to agentic engineering. MIT licensed. (★ 70,755)
 
 ## Coding Agents & Computer Use
 
@@ -212,6 +213,7 @@ The antivirus for the skills gold rush. NVIDIA's scanner detects prompt injectio
 - **[Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon)** — Cross-harness, self-improving memory layer for AI agents — works across Claude Code, Codex, Cursor and other harnesses, so agents share memory no matter which tool they run in. (★ 4,295)
 - **[weave-os/router](https://github.com/weave-os/router)** — A model router for agentic systems — it sits between your agents and the model providers and sends every prompt to the best model for the job in under 50ms, promising 40–70% cost savings with one endpoint change. (★ 5,872)
 - **[vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)** — Zero-cloud local memory for 53 coding agents — indexes session logs on disk with sub-millisecond search, so your agents remember and nothing leaves your machine. MIT licensed. (★ 1,903)
+- **[jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)** — A Python course on production-grade agentic RAG — retrieval-augmented generation combined with agent workflows, past the tutorial stage. MIT licensed; no description or topics set on GitHub, so details beyond the title are thin. (★ 10,712)
 
 ## Local AI & Model Serving
 
@@ -380,6 +382,8 @@ The antivirus for the skills gold rush. NVIDIA's scanner detects prompt injectio
 - **[LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)** — A truly independent web browser with a new engine written from scratch — not built on Chromium or Firefox, giving the web a third independent engine again. (★ 71,451)
 - **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** — Mirror and control an Android phone from your computer over USB or Wi-Fi, with mouse and keyboard and no app to install on the phone — the best-in-class tool for demos and recording. Apache-2.0 licensed. (★ 157,498)
 - **[longbridge/gpui-kit](https://github.com/longbridge/gpui-kit)** — Rust GUI components for cross-platform desktop apps, built on GPUI, the GPU-accelerated UI framework from the Zed team — the component library GPUI was missing. License reported as NOASSERTION, so check terms before building on it. (★ 22,904)
+- **[Zaneris/passenger](https://github.com/Zaneris/passenger)** — A new open-source, cross-platform IDE for C# and .NET built with Avalonia — Roslyn editor, debugger with Hot Reload, profiling, XAML tooling, and a built-in MCP server for coding agents. MIT licensed. (★ 1,695)
+- **[gofiber/fiber](https://github.com/gofiber/fiber)** — Express, but in Go — a fast web framework inspired by Express, aimed at REST APIs and web services with familiar ergonomics for Node developers. MIT licensed. (★ 40,498)
 
 ## Learning & Education
 
@@ -447,6 +451,7 @@ The antivirus for the skills gold rush. NVIDIA's scanner detects prompt injectio
 - **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** — An AI autonomous penetration testing system — self-hosted and model-agnostic, it plans and runs security tests and produces evidence-backed findings, for systems you are authorized to test. AGPL-3.0 licensed. (★ 38,585)
 - **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** — An AI pentester for web apps and APIs that analyzes your source code, finds attack vectors, and executes real exploits to prove vulnerabilities before they reach production — for systems you are authorized to test. AGPL-3.0 licensed. (★ 53,137)
 - **[antoniaci/blackbird](https://github.com/antoniaci/blackbird)** — An OSINT tool that searches for accounts by username and email across social networks. No license stated, so check before reusing. (★ 10,590)
+- **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)** — One scanner for vulnerabilities, misconfigurations, exposed secrets, and SBOMs across containers, Kubernetes, code repositories, and clouds. Apache-2.0 licensed. (★ 40,320)
 
 ## Productivity, Office & Self-Hosting
 
