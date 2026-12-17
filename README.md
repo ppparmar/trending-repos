@@ -1,22 +1,22 @@
 # Trending Repos — A Month of GitHub Trending, Curated
 
-434 repositories that trended on GitHub between October 4 and December 16, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
+439 repositories that trended on GitHub between October 4 and December 17, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
 
 ## Contents
 
-- [Agent Skills & Workflows (55)](#agent-skills--workflows)
+- [Agent Skills & Workflows (56)](#agent-skills--workflows)
 - [Coding Agents & Computer Use (64)](#coding-agents--computer-use)
-- [Agent Infrastructure: Memory, RAG & Knowledge (25)](#agent-infrastructure-memory-rag--knowledge)
+- [Agent Infrastructure: Memory, RAG & Knowledge (26)](#agent-infrastructure-memory-rag--knowledge)
 - [Local AI & Model Serving (24)](#local-ai--model-serving)
-- [Voice, Audio & Video (26)](#voice-audio--video)
+- [Voice, Audio & Video (27)](#voice-audio--video)
 - [Design & UI (17)](#design--ui)
-- [Developer Tools & Frameworks (88)](#developer-tools--frameworks)
+- [Developer Tools & Frameworks (89)](#developer-tools--frameworks)
 - [Learning & Education (25)](#learning--education)
 - [Trading & Finance (9)](#trading--finance)
 - [Security Research (23)](#security-research)
 - [Productivity, Office & Self-Hosting (34)](#productivity-office--self-hosting)
 - [Data, Scraping & Infrastructure (28)](#data-scraping--infrastructure)
-- [Robotics, Hardware & Fun (16)](#robotics-hardware--fun)
+- [Robotics, Hardware & Fun (17)](#robotics-hardware--fun)
 
 ## Agent Skills & Workflows
 
@@ -52,6 +52,7 @@
 - **[twostraws/SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill)** — SwiftUI agent skill for Claude Code, Codex, and other AI tools. (★ 6,478)
 - **[danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill)** — Simplified Technical English rules as a Claude Code skill for rewriting ambiguous agent output. (★ 6,088)
 - **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** — Claude Code skill bundle for bug hunting — 82 skills and 681 disclosed-report patterns across 24 vulnerability classes, for systems you're authorized to test. (★ 5,897)
+- **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** — Google's official skills for the Gemini API, SDK, and model/agent interactions — the first-party pack for building with Gemini the Google way. (★ 5,694)
 - **[microsoft/skill-recorder](https://github.com/microsoft/skill-recorder)** — Records your on-screen work session and reconstructs it as a reusable Skill for Microsoft Autopilots. (★ 5,151)
 - **[expo/skills](https://github.com/expo/skills)** — Official AI agent skills for working with Expo projects and Expo Application Services. (★ 3,360)
 - **[aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws)** — Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS. (★ 2,969)
@@ -149,6 +150,7 @@
 - **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** — Turns a whole codebase into a queryable knowledge graph your coding agent can walk, with every edge explained. (★ 129,541)
 - **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** — Persistent context across sessions for every agent — captures everything your agent does. (★ 113,305)
 - **[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)** — Compresses tool outputs, logs, files, and RAG chunks before they reach the LLM — 20% fewer tokens for coding agents, 60–95% for JSON. (★ 75,990)
+- **[MemPalace/mempalace](https://github.com/MemPalace/mempalace)** — Open-source AI memory system backed by ChromaDB and exposed over MCP — pitched as the best-benchmarked in its class, and free. (★ 60,976)
 - **[vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)** — Agent memory that learns. (★ 59,004)
 - **[facebookresearch/faiss](https://github.com/facebookresearch/faiss)** — A library for efficient similarity search and clustering of dense vectors — the engine that finds the nearest neighbors in your embedding space, fast, and the foundation under most RAG and recommendation systems. (★ 41,955)
 - **[VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)** — A document index for reasoning-based RAG — no vector store, no embeddings to maintain. (★ 39,338)
@@ -221,6 +223,7 @@
 - **[pablostanley/yoinks](https://github.com/pablostanley/yoinks)** — Download any video from your terminal, no shady ads. (★ 6,637)
 - **[Kruk2/jasna](https://github.com/Kruk2/jasna)** — Video restoration tool (★ 4,521)
 - **[samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp)** — MCP server that lets your AI agent drive DaVinci Resolve Studio — timelines, clips, and cuts through the Model Context Protocol. (★ 4,450)
+- **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** — Cinematic launch films and motion design from code, directed by your coding agent. (★ 2,659)
 - **[anomalyco/hex](https://github.com/anomalyco/hex)** — macOS/Linux local-first dictation — hold a key, speak, and text appears anywhere. (★ 2,619)
 - **[Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo)** — Windows video player with AI super resolution and DLSS 5 enhancement for videos, images, and capture sources. (★ 1,434)
 - **[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** — Local video editor for coding agents — 42 FFmpeg tools with an MCP server for Claude Code, Cursor, and Codex; cut, captions, reframe, and platform exports with no cloud or API keys. (★ 6,167)
@@ -266,6 +269,7 @@
 - **[oven-sh/bun](https://github.com/oven-sh/bun)** — Incredibly fast JavaScript runtime, bundler, test runner, and package manager — all in one. (★ 96,433)
 - **[nvm-sh/nvm](https://github.com/nvm-sh/nvm)** — Node Version Manager — manage multiple active Node.js versions. (★ 95,765)
 - **[zed-industries/zed](https://github.com/zed-industries/zed)** — A high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. (★ 94,058)
+- **[mermaid-js/mermaid](https://github.com/mermaid-js/mermaid)** — Diagrams from text, like Markdown — flowcharts and sequence diagrams as code, rendered in your README and docs. (★ 91,551)
 - **[vitejs/vite](https://github.com/vitejs/vite)** — Next-generation frontend tooling: an instant dev server with hot module replacement and a fast production build. (★ 83,596)
 - **[caddyserver/caddy](https://github.com/caddyserver/caddy)** — Fast, extensible multi-platform web server with automatic HTTPS. (★ 78,798)
 - **[ghostty-org/ghostty](https://github.com/ghostty-org/ghostty)** — Fast, feature-rich, cross-platform terminal emulator with platform-native UI and GPU acceleration. (★ 63,382)
@@ -486,6 +490,7 @@
 ## Robotics, Hardware & Fun
 
 - **[ruvnet/RuView](https://github.com/ruvnet/RuView)** — Turns commodity WiFi signals into real-time spatial intelligence, vital-sign monitoring, and presence detection — no cameras. (★ 100,547)
+- **[commaai/openpilot](https://github.com/commaai/openpilot)** — Open-source operating system that upgrades driver assistance on 300+ supported cars — comma.ai's alternative to factory systems. (★ 64,975)
 - **[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)** — A spy-satellite simulator in your browser, with real live spatial-intelligence data. (★ 62,905)
 - **[boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5)** — Tool for automatically porting PS5 executables to Linux and Windows. (★ 51,359)
 - **[DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym)** — Open-source gym and body-weight tracker for iPhone, Apple Watch, and Android. (★ 19,577)
