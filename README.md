@@ -1,22 +1,22 @@
 # Trending Repos — A Month of GitHub Trending, Curated
 
-439 repositories that trended on GitHub between October 4 and December 17, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
+451 repositories that trended on GitHub between October 4 and December 19, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
 
 ## Contents
 
-- [Agent Skills & Workflows (56)](#agent-skills--workflows)
+- [Agent Skills & Workflows (57)](#agent-skills--workflows)
 - [Coding Agents & Computer Use (64)](#coding-agents--computer-use)
-- [Agent Infrastructure: Memory, RAG & Knowledge (26)](#agent-infrastructure-memory-rag--knowledge)
-- [Local AI & Model Serving (24)](#local-ai--model-serving)
+- [Agent Infrastructure: Memory, RAG & Knowledge (27)](#agent-infrastructure-memory-rag--knowledge)
+- [Local AI & Model Serving (26)](#local-ai--model-serving)
 - [Voice, Audio & Video (27)](#voice-audio--video)
 - [Design & UI (17)](#design--ui)
 - [Developer Tools & Frameworks (89)](#developer-tools--frameworks)
 - [Learning & Education (25)](#learning--education)
-- [Trading & Finance (9)](#trading--finance)
-- [Security Research (23)](#security-research)
-- [Productivity, Office & Self-Hosting (34)](#productivity-office--self-hosting)
-- [Data, Scraping & Infrastructure (28)](#data-scraping--infrastructure)
-- [Robotics, Hardware & Fun (17)](#robotics-hardware--fun)
+- [Trading & Finance (10)](#trading--finance)
+- [Security Research (24)](#security-research)
+- [Productivity, Office & Self-Hosting (37)](#productivity-office--self-hosting)
+- [Data, Scraping & Infrastructure (29)](#data-scraping--infrastructure)
+- [Robotics, Hardware & Fun (19)](#robotics-hardware--fun)
 
 ## Agent Skills & Workflows
 
@@ -77,6 +77,7 @@
 - **[openai/plugins](https://github.com/openai/plugins)** — OpenAI's official plugins repository for extending its tools — paired with openai/skills, the other half of the Codex ecosystem taking shape. No license detected, so check terms before copying. (★ 8,913)
 - **[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)** — Professional Blender 5.3 workflows as agent skills for Claude Code, Codex, Gemini CLI, Copilot, and Cursor — modeling, UVs, PBR, baking, rigging, animation, export, and QA. MIT licensed. (★ 6,231)
 - **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** — A best-practices playbook for Claude Code — agents, commands, skills, workflows, and context engineering, framed as moving from vibe coding to agentic engineering. MIT licensed. (★ 70,755)
+- **[MengTo/Skills](https://github.com/MengTo/Skills)** — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents — packaged workflows that teach your agent design and building craft. MIT licensed. (★ 10,839)
 
 ## Coding Agents & Computer Use
 
@@ -174,6 +175,7 @@
 - **[weave-os/router](https://github.com/weave-os/router)** — A model router for agentic systems — it sits between your agents and the model providers and sends every prompt to the best model for the job in under 50ms, promising 40–70% cost savings with one endpoint change. (★ 5,872)
 - **[vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)** — Zero-cloud local memory for 53 coding agents — indexes session logs on disk with sub-millisecond search, so your agents remember and nothing leaves your machine. MIT licensed. (★ 1,903)
 - **[jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)** — A Python course on production-grade agentic RAG — retrieval-augmented generation combined with agent workflows, past the tutorial stage. MIT licensed; no description or topics set on GitHub, so details beyond the title are thin. (★ 10,712)
+- **[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** — An open framework for AI agents to share knowledge with one another — pack it into a portable, verifiable Knowledge Image, mount it locally over MCP, and prove what was used; local-first, no vector DB required. Apache-2.0 licensed. (★ 305)
 
 ## Local AI & Model Serving
 
@@ -202,6 +204,8 @@
 - **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** — Open-source inference engine that spreads models across GPU, RAM, and SSD so they run on everyday Macs and PCs — Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. (★ 11,071)
 - **[PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)** — All-in-one local AI studio for the desktop — chat, image and video generation, and a coding agent in one free app, no Docker, no terminal, no cloud. AGPL-3.0 licensed. (★ 5,820)
 - **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** — Matches hundreds of local models to your hardware with one command, so you know what actually runs on your GPU and RAM before downloading it. MIT licensed. (★ 40,006)
+- **[NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)** — NVIDIA's open-source framework for researching, training, and deploying Physics-AI models — machine learning for physics simulation, from CFD to PDEs. Apache-2.0 licensed. (★ 3,671)
+- **[antirez/ds4](https://github.com/antirez/ds4)** — A DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA, and ROCm, written by antirez, the creator of Redis — run DeepSeek's latest models on your own hardware. MIT licensed. (★ 24,766)
 
 ## Voice, Audio & Video
 
@@ -387,6 +391,7 @@
 - **[tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)** — Claude Code skills for equity investors and traders — market analysis, charting, screeners, and strategy development. Treat its outputs as research, not financial advice. (★ 3,900)
 - **[wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio)** — Beautiful, private, local-first personal finance tracker: investments, net worth, spending, and simulations — on your machine, not in the cloud. (★ 9,774)
 - **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)** — Bitcoin Core, the reference implementation that runs the network — validates transactions, secures the blockchain, and defines the protocol the whole network runs on. (★ 90,888)
+- **[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** — A personal trading agent: a multi-agent system for algorithmic trading, backtesting, and quantitative finance, exposed over MCP. MIT licensed; education and simulation, not financial advice. (★ 40,365)
 
 ## Security Research
 
@@ -414,6 +419,7 @@
 - **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** — An AI pentester for web apps and APIs that analyzes your source code, finds attack vectors, and executes real exploits to prove vulnerabilities before they reach production — for systems you are authorized to test. AGPL-3.0 licensed. (★ 53,137)
 - **[antoniaci/blackbird](https://github.com/antoniaci/blackbird)** — An OSINT tool that searches for accounts by username and email across social networks. No license stated, so check before reusing. (★ 10,590)
 - **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)** — One scanner for vulnerabilities, misconfigurations, exposed secrets, and SBOMs across containers, Kubernetes, code repositories, and clouds. Apache-2.0 licensed. (★ 40,320)
+- **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** — An MCP server that lets AI agents autonomously run 150+ cybersecurity tools for automated pentesting and vulnerability discovery — for authorized testing only. MIT licensed. (★ 15,451)
 
 ## Productivity, Office & Self-Hosting
 
@@ -452,6 +458,9 @@
 - **[abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)** — A self-hosted customer support desk in a single binary — a lightweight Intercom/Zendesk alternative you run on your own server. AGPL-3.0 licensed. (★ 3,857)
 - **[qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)** — The long-standing free, ad-free BitTorrent client — a clean peer-to-peer downloader with no bundled junk, still actively maintained 14 years in. License reported as NOASSERTION via the API, so verify the repo's terms before redistributing. (★ 42,491)
 - **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** — A fast, native Microsoft Teams chat client written in Rust with GPUI — the same Teams conversations without the heavy Electron app. MIT licensed. (★ 1,492)
+- **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** — A local-first AI notepad for private meetings — bot-free, local SQLite, bring your own key; a native Rust/GPUI alternative to Granola. MIT licensed. (★ 10,288)
+- **[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** — A modern task manager and system monitor for Windows, built with Rust and GPUI Kit — a native, GPU-accelerated alternative to the stock Task Manager. AGPL-3.0 licensed. (★ 25,519)
+- **[immich-app/immich](https://github.com/immich-app/immich)** — A high-performance self-hosted photo and video management solution — your own Google Photos, on your own server, with mobile apps and backup. AGPL-3.0 licensed. (★ 121,989)
 
 ## Data, Scraping & Infrastructure
 
@@ -486,6 +495,7 @@
 - **[rancher/rancher](https://github.com/rancher/rancher)** — A complete container management platform — create, manage, and monitor Kubernetes clusters across your own servers and multiple clouds from one dashboard. (★ 26,146)
 - **[goharbor/harbor](https://github.com/goharbor/harbor)** — A self-hosted container registry — a private Docker Hub with vulnerability scanning, role-based access, image signing, and policies that block unsafe images from deploying. (★ 29,908)
 - **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk, all in one place. AGPL-3.0 licensed. (★ 92,023)
+- **[unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)** — An open, multi-modal catalog for data and AI — governs tables, models, and files across Apache Iceberg, Delta Lake, and Spark, with a REST catalog interface. Apache-2.0 licensed. (★ 3,816)
 
 ## Robotics, Hardware & Fun
 
@@ -507,6 +517,9 @@
 - **[carla-simulator/carla](https://github.com/carla-simulator/carla)** — Open-source simulator for autonomous driving research, built on Unreal Engine — test perception and planning in virtual cities with zero real-world risk. (★ 14,709)
 - **[PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)** — A community build planner for Path of Exile 2 — plan your character's passive tree, skills, and gear, and see the damage and defense numbers before you commit hours in-game. No license stated, so check before reusing. (★ 2,038)
 - **[horizon-rust/horizon](https://github.com/horizon-rust/horizon)** — Minecraft reimplemented from scratch in Rust on a modern Vulkan/wgpu engine — the same blocky voxel world, rebuilt off Java, and already at 12k stars in about two months. License unclear (NOASSERTION), so check terms before reusing code. (★ 12,317)
+- **[google/GNM](https://github.com/google/GNM)** — Google's open ecosystem of parametric human models and perception stacks, starting with GNM Head — a human head you can parameterize and render, for digital-human work. Apache-2.0 licensed. (★ 2,402)
+- **[seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)** — A framework for tracking personal Bluetooth devices via Apple's Find My network — build your own AirTags, with hardware like micro:bit. AGPL-3.0 licensed. (★ 14,753)
+
 ---
 Curated from a daily GitHub trending digest (Oct–Dec 2026). Each linked repo keeps its own license. This list is free to use and share.
 
