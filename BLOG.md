@@ -1,6 +1,6 @@
-# 451 GitHub Repos Worth Your Attention: Seven Weeks of Trending, Curated
+# 455 GitHub Repos Worth Your Attention: Seven Weeks of Trending, Curated
 
-Every morning from October 4 to December 19, 2026, I pulled GitHub's daily trending page, enriched the top repos with live API data, and picked the 5–7 freshest ones for a daily digest — never repeating a repo. This post is the whole run so far, distilled: **451 repositories**, each one trending for a reason, organized by what it actually does.
+Every morning from October 4 to December 20, 2026, I pulled GitHub's daily trending page, enriched the top repos with live API data, and picked the 5–7 freshest ones for a daily digest — never repeating a repo. This post is the whole run so far, distilled: **455 repositories**, each one trending for a reason, organized by what it actually does.
 
 The month had a clear arc. It opened with the agent-skills gold rush, moved through computer-use agents and local AI, and closed with official skill packs from Anthropic, Google, GitHub, and Microsoft — the moment first-party skills became the new docs. The agent-tooling wave kept rolling into late November: model routers, agent memory, multi-agent frameworks, and a self-hosted remote desktop that out-stars most of the list. Along the way: local model serving, offline voice, self-hosted everything, and a surprising amount of taste.
 
@@ -187,6 +187,8 @@ The antivirus for the skills gold rush. NVIDIA's scanner detects prompt injectio
 - **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** — Coding agent from MiniMax AI, built to deliver intelligence under cost and attention constraints — it does the coding-agent job while keeping token usage and context in check. (★ 2,814)
 - **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** — An open-source Python framework for building multi-agent systems that run fully offline on your own computer — built for regulated teams that can't send data to outside APIs. (★ 9,941)
 - **[oraios/serena](https://github.com/oraios/serena)** — An MCP toolkit that gives coding agents semantic code retrieval and editing — the IDE for your agent, so it understands the codebase instead of reading files blindly. License reported as NOASSERTION, so check terms before building on it. (★ 32,259)
+- **[1jehuang/jcode](https://github.com/1jehuang/jcode)** — A high-performance coding-agent harness written in Rust, built for heavy multi-agent development workflows — the scaffolding that runs coding agents, at native speed. MIT licensed. (★ 22,863)
+- **[google-research/harness2](https://github.com/google-research/harness2)** — A Google Research repository with no description, topics, or homepage — the name suggests agent-harness research, but the repo itself doesn't say, so read the README before judging it. Apache-2.0 licensed. (★ 30,583)
 
 ## Agent Infrastructure: Memory, RAG & Knowledge
 
@@ -462,6 +464,7 @@ The antivirus for the skills gold rush. NVIDIA's scanner detects prompt injectio
 - **[antoniaci/blackbird](https://github.com/antoniaci/blackbird)** — An OSINT tool that searches for accounts by username and email across social networks. No license stated, so check before reusing. (★ 10,590)
 - **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)** — One scanner for vulnerabilities, misconfigurations, exposed secrets, and SBOMs across containers, Kubernetes, code repositories, and clouds. Apache-2.0 licensed. (★ 40,320)
 - **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** — An MCP server that lets AI agents autonomously run 150+ cybersecurity tools for automated pentesting and vulnerability discovery — for authorized testing only. MIT licensed. (★ 15,451)
+- **[openhackai/OpenHack](https://github.com/openhackai/OpenHack)** — An open-source penetration-testing harness driven by LLM agents, covering hacking, SAST, and security testing — for systems you're authorized to test. AGPL-3.0 licensed. (★ 2,420)
 
 ## Productivity, Office & Self-Hosting
 
@@ -561,6 +564,7 @@ The antivirus for the skills gold rush. NVIDIA's scanner detects prompt injectio
 - **[horizon-rust/horizon](https://github.com/horizon-rust/horizon)** — Minecraft reimplemented from scratch in Rust on a modern Vulkan/wgpu engine — the same blocky voxel world, rebuilt off Java, and already at 12k stars in about two months. License unclear (NOASSERTION), so check terms before reusing code. (★ 12,317)
 - **[google/GNM](https://github.com/google/GNM)** — Google's open ecosystem of parametric human models and perception stacks, starting with GNM Head — a human head you can parameterize and render, for digital-human work. Apache-2.0 licensed. (★ 2,402)
 - **[seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)** — A framework for tracking personal Bluetooth devices via Apple's Find My network — build your own AirTags, with hardware like micro:bit. AGPL-3.0 licensed. (★ 14,753)
+- **[ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research)** — Open-source PS5 jailbreak research for firmware 14.00–14.23, with kernel read/write reported complete — a homebrew research milestone. License unclear (NOASSERTION), so check terms before reusing. (★ 850)
 
 ---
 
