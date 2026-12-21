@@ -1,6 +1,6 @@
 # Trending Repos — A Month of GitHub Trending, Curated
 
-455 repositories that trended on GitHub between October 4 and December 20, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
+458 repositories that trended on GitHub between October 4 and December 21, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
 
 ## Contents
 
@@ -13,10 +13,10 @@
 - [Developer Tools & Frameworks (89)](#developer-tools--frameworks)
 - [Learning & Education (25)](#learning--education)
 - [Trading & Finance (10)](#trading--finance)
-- [Security Research (25)](#security-research)
+- [Security Research (26)](#security-research)
 - [Productivity, Office & Self-Hosting (37)](#productivity-office--self-hosting)
-- [Data, Scraping & Infrastructure (29)](#data-scraping--infrastructure)
-- [Robotics, Hardware & Fun (20)](#robotics-hardware--fun)
+- [Data, Scraping & Infrastructure (30)](#data-scraping--infrastructure)
+- [Robotics, Hardware & Fun (21)](#robotics-hardware--fun)
 
 ## Agent Skills & Workflows
 
@@ -423,6 +423,7 @@
 - **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)** — One scanner for vulnerabilities, misconfigurations, exposed secrets, and SBOMs across containers, Kubernetes, code repositories, and clouds. Apache-2.0 licensed. (★ 40,320)
 - **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** — An MCP server that lets AI agents autonomously run 150+ cybersecurity tools for automated pentesting and vulnerability discovery — for authorized testing only. MIT licensed. (★ 15,451)
 - **[openhackai/OpenHack](https://github.com/openhackai/OpenHack)** — An open-source penetration-testing harness driven by LLM agents, covering hacking, SAST, and security testing — for systems you're authorized to test. AGPL-3.0 licensed. (★ 2,420)
+- **[NVIDIA/garak](https://github.com/NVIDIA/garak)** — NVIDIA's LLM vulnerability scanner — probes language models for prompt injection, data leakage, and jailbreaks, the way a vulnerability scanner probes a server. Apache-2.0 licensed. (★ 11,288)
 
 ## Productivity, Office & Self-Hosting
 
@@ -499,6 +500,7 @@
 - **[goharbor/harbor](https://github.com/goharbor/harbor)** — A self-hosted container registry — a private Docker Hub with vulnerability scanning, role-based access, image signing, and policies that block unsafe images from deploying. (★ 29,908)
 - **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk, all in one place. AGPL-3.0 licensed. (★ 92,023)
 - **[unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)** — An open, multi-modal catalog for data and AI — governs tables, models, and files across Apache Iceberg, Delta Lake, and Spark, with a REST catalog interface. Apache-2.0 licensed. (★ 3,816)
+- **[deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)** — DeepSeek's high-performance distributed file system for AI training and inference workloads, with erasure coding, RDMA, and KV-cache support. MIT licensed. (★ 11,380)
 
 ## Robotics, Hardware & Fun
 
@@ -523,6 +525,7 @@
 - **[google/GNM](https://github.com/google/GNM)** — Google's open ecosystem of parametric human models and perception stacks, starting with GNM Head — a human head you can parameterize and render, for digital-human work. Apache-2.0 licensed. (★ 2,402)
 - **[seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)** — A framework for tracking personal Bluetooth devices via Apple's Find My network — build your own AirTags, with hardware like micro:bit. AGPL-3.0 licensed. (★ 14,753)
 - **[ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research)** — Open-source PS5 jailbreak research for firmware 14.00–14.23, with kernel read/write reported complete — a homebrew research milestone. License unclear (NOASSERTION), so check terms before reusing. (★ 850)
+- **[HuskerMinion/techo5](https://github.com/HuskerMinion/techo5)** — Open firmware for the Echo Show 5 (1st and 2nd gen) — Alpine Linux instead of Android, no Alexa, turning it into a local Home Assistant voice satellite with on-device wake word and SSH. MIT licensed. (★ 1,553)
 
 ---
 Curated from a daily GitHub trending digest (Oct–Dec 2026). Each linked repo keeps its own license. This list is free to use and share.
