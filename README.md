@@ -1,21 +1,21 @@
 # Trending Repos — A Month of GitHub Trending, Curated
 
-458 repositories that trended on GitHub between October 4 and December 21, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
+464 repositories that trended on GitHub between October 4 and December 23, 2026, collected by a daily digest that never repeated a repo. Each entry is one plain-English line: what the repo does, and its star count as of November 2026. Jump to a category, find something worth building with, and star it.
 
 ## Contents
 
 - [Agent Skills & Workflows (57)](#agent-skills--workflows)
-- [Coding Agents & Computer Use (66)](#coding-agents--computer-use)
+- [Coding Agents & Computer Use (67)](#coding-agents--computer-use)
 - [Agent Infrastructure: Memory, RAG & Knowledge (27)](#agent-infrastructure-memory-rag--knowledge)
 - [Local AI & Model Serving (26)](#local-ai--model-serving)
-- [Voice, Audio & Video (27)](#voice-audio--video)
-- [Design & UI (17)](#design--ui)
-- [Developer Tools & Frameworks (89)](#developer-tools--frameworks)
+- [Voice, Audio & Video (28)](#voice-audio--video)
+- [Design & UI (19)](#design--ui)
+- [Developer Tools & Frameworks (90)](#developer-tools--frameworks)
 - [Learning & Education (25)](#learning--education)
 - [Trading & Finance (10)](#trading--finance)
 - [Security Research (26)](#security-research)
 - [Productivity, Office & Self-Hosting (37)](#productivity-office--self-hosting)
-- [Data, Scraping & Infrastructure (30)](#data-scraping--infrastructure)
+- [Data, Scraping & Infrastructure (31)](#data-scraping--infrastructure)
 - [Robotics, Hardware & Fun (21)](#robotics-hardware--fun)
 
 ## Agent Skills & Workflows
@@ -147,6 +147,7 @@
 - **[oraios/serena](https://github.com/oraios/serena)** — An MCP toolkit that gives coding agents semantic code retrieval and editing — the IDE for your agent, so it understands the codebase instead of reading files blindly. License reported as NOASSERTION, so check terms before building on it. (★ 32,259)
 - **[1jehuang/jcode](https://github.com/1jehuang/jcode)** — A high-performance coding-agent harness written in Rust, built for heavy multi-agent development workflows — the scaffolding that runs coding agents, at native speed. MIT licensed. (★ 22,863)
 - **[google-research/harness2](https://github.com/google-research/harness2)** — A Google Research repository with no description, topics, or homepage — the name suggests agent-harness research, but the repo itself doesn't say, so read the README before judging it. Apache-2.0 licensed. (★ 30,583)
+- **[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)** — NVIDIA's open computer-use agent and CLI for desktop, browser, and terminal workflows, run against isolated target machines so the agent can click, browse, and run commands without taking over your own desktop. Apache-2.0 licensed. (★ 7,376)
 
 ## Agent Infrastructure: Memory, RAG & Knowledge
 
@@ -215,6 +216,7 @@
 - **[harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)** — Generate HD short videos from a topic or keyword with an automated AI workflow. (★ 138,612)
 - **[openai/whisper](https://github.com/openai/whisper)** — OpenAI's speech-to-text model — near-human accuracy in 99 languages, free and fully offline. (★ 112,558)
 - **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** — Open-source, fully local ElevenLabs alternative — voice cloning, voice design, and video dubbing. (★ 101,548)
+- **[hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)** — Real-time face swapping and one-click video deepfake from a single photo, running locally — a 101k-star synthetic-media tool where consent, detection, and misuse risks are the story, not impersonation. AGPL-3.0 licensed. (★ 101,206)
 - **[OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut)** — Open-source CapCut alternative: timeline editing, effects, and export for short-form video, free and open. (★ 97,890)
 - **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** — Write HTML, render video — built for agents. (★ 79,306)
 - **[calesthio/OpenMontage](https://github.com/calesthio/OpenMontage)** — World's first open-source agentic video production system — 12 pipelines, 100+ tools, 700+ agent skills. (★ 76,919)
@@ -256,8 +258,10 @@
 - **[elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills)** — A collection of AI design skills that teach coding agents to make good visual decisions. (★ 10,569)
 - **[basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas)** — Open-source infinite canvas workbench for AI creation: image and video generation, agent assistance, and multi-agent collaboration. (★ 10,105)
 - **[jakubkrehel/skills](https://github.com/jakubkrehel/skills)** — A collection of agent skills that help you build great interfaces. (★ 9,101)
+- **[Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)** — 43+ crafted UI transitions packaged with agent skills, so Claude Code or Cursor can pick and apply polished motion in your workflow — a motion-design pattern library your coding agent can actually use. Custom license: transitions/skills free for personal and commercial use, no redistributing the library as a competing product. (★ 7,722)
 - **[thesysdev/openui](https://github.com/thesysdev/openui)** — The open standard for generative UI — lets AI agents generate user interfaces on the fly, with React components, LangChain and Mastra support. (★ 16,772)
 - **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** — A collection of DESIGN.md files analysed from popular brand design systems — drop one into your project and let coding agents generate a matching, on-brand UI. (★ 134,098)
+- **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — An AI skill that gives coding agents design intelligence for professional UI/UX across platforms, plugging into Claude Code, Codex, Cursor, Copilot, and Windsurf to stop agents shipping generic-looking interfaces. MIT licensed. (★ 166,774)
 
 ## Developer Tools & Frameworks
 
@@ -352,6 +356,7 @@
 - **[longbridge/gpui-kit](https://github.com/longbridge/gpui-kit)** — Rust GUI components for cross-platform desktop apps, built on GPUI, the GPU-accelerated UI framework from the Zed team — the component library GPUI was missing. License reported as NOASSERTION, so check terms before building on it. (★ 22,904)
 - **[Zaneris/passenger](https://github.com/Zaneris/passenger)** — A new open-source, cross-platform IDE for C# and .NET built with Avalonia — Roslyn editor, debugger with Hot Reload, profiling, XAML tooling, and a built-in MCP server for coding agents. MIT licensed. (★ 1,695)
 - **[gofiber/fiber](https://github.com/gofiber/fiber)** — Express, but in Go — a fast web framework inspired by Express, aimed at REST APIs and web services with familiar ergonomics for Node developers. MIT licensed. (★ 40,498)
+- **[twbs/bootstrap](https://github.com/twbs/bootstrap)** — The classic HTML/CSS/JS framework for responsive, mobile-first websites — grids, components, and utilities a generation of sites was built on, still actively shipped after 15 years. MIT licensed. (★ 175,260)
 
 ## Learning & Education
 
@@ -501,6 +506,7 @@
 - **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk, all in one place. AGPL-3.0 licensed. (★ 92,023)
 - **[unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)** — An open, multi-modal catalog for data and AI — governs tables, models, and files across Apache Iceberg, Delta Lake, and Spark, with a REST catalog interface. Apache-2.0 licensed. (★ 3,816)
 - **[deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)** — DeepSeek's high-performance distributed file system for AI training and inference workloads, with erasure coding, RDMA, and KV-cache support. MIT licensed. (★ 11,380)
+- **[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** — Reverse-engineers a website into a typed API client via your coding agent (Claude Code, Codex, Cursor, OpenCode), so sites without a public API still give you clean, typed calls instead of scraped HTML — check each site's terms first. MIT licensed. (★ 7,048)
 
 ## Robotics, Hardware & Fun
 
