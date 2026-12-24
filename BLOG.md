@@ -1,6 +1,6 @@
-# 464 GitHub Repos Worth Your Attention: Seven Weeks of Trending, Curated
+# 469 GitHub Repos Worth Your Attention: Seven Weeks of Trending, Curated
 
-Every morning from October 4 to December 23, 2026, I pulled GitHub's daily trending page, enriched the top repos with live API data, and picked the 5–7 freshest ones for a daily digest — never repeating a repo. This post is the whole run so far, distilled: **464 repositories**, each one trending for a reason, organized by what it actually does.
+Every morning from October 4 to December 24, 2026, I pulled GitHub's daily trending page, enriched the top repos with live API data, and picked the 5–7 freshest ones for a daily digest — never repeating a repo. This post is the whole run so far, distilled: **469 repositories**, each one trending for a reason, organized by what it actually does.
 
 The month had a clear arc. It opened with the agent-skills gold rush, moved through computer-use agents and local AI, and closed with official skill packs from Anthropic, Google, GitHub, and Microsoft — the moment first-party skills became the new docs. The agent-tooling wave kept rolling into late November: model routers, agent memory, multi-agent frameworks, and a self-hosted remote desktop that out-stars most of the list. Along the way: local model serving, offline voice, self-hosted everything, and a surprising amount of taste.
 
@@ -120,6 +120,7 @@ The antivirus for the skills gold rush. NVIDIA's scanner detects prompt injectio
 - **[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)** — Professional Blender 5.3 workflows as agent skills for Claude Code, Codex, Gemini CLI, Copilot, and Cursor — modeling, UVs, PBR, baking, rigging, animation, export, and QA. MIT licensed. (★ 6,231)
 - **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** — A best-practices playbook for Claude Code — agents, commands, skills, workflows, and context engineering, framed as moving from vibe coding to agentic engineering. MIT licensed. (★ 70,755)
 - **[MengTo/Skills](https://github.com/MengTo/Skills)** — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents — packaged workflows that teach your agent design and building craft. MIT licensed. (★ 10,839)
+- **[google-gemini/demolab](https://github.com/google-gemini/demolab)** — Google's own collection of skills, prompts, and scripts used to build and reproduce Gemini model demos — read and rerun the actual setup instead of guessing how a polished demo was prompted. Apache-2.0 licensed. (★ 8,997)
 
 ## Coding Agents & Computer Use
 
@@ -190,6 +191,8 @@ The antivirus for the skills gold rush. NVIDIA's scanner detects prompt injectio
 - **[1jehuang/jcode](https://github.com/1jehuang/jcode)** — A high-performance coding-agent harness written in Rust, built for heavy multi-agent development workflows — the scaffolding that runs coding agents, at native speed. MIT licensed. (★ 22,863)
 - **[google-research/harness2](https://github.com/google-research/harness2)** — A Google Research repository with no description, topics, or homepage — the name suggests agent-harness research, but the repo itself doesn't say, so read the README before judging it. Apache-2.0 licensed. (★ 30,583)
 - **[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)** — NVIDIA's open computer-use agent and CLI for desktop, browser, and terminal workflows, run against isolated target machines so the agent can click, browse, and run commands without taking over your own desktop. Apache-2.0 licensed. (★ 7,376)
+- **[anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime)** — Anthropic's lightweight sandbox that restricts which files a process can touch and which network connections it can make, enforced by the operating system — a fenced yard for AI agents without container overhead. Apache-2.0 licensed. (★ 8,136)
+- **[pydantic/monty](https://github.com/pydantic/monty)** — A secure Python sandbox written in Rust, purpose-built for AI-written code — model-generated Python runs in a controlled environment instead of your real process. MIT licensed. (★ 9,749)
 
 ## Agent Infrastructure: Memory, RAG & Knowledge
 
@@ -399,6 +402,7 @@ The antivirus for the skills gold rush. NVIDIA's scanner detects prompt injectio
 - **[Zaneris/passenger](https://github.com/Zaneris/passenger)** — A new open-source, cross-platform IDE for C# and .NET built with Avalonia — Roslyn editor, debugger with Hot Reload, profiling, XAML tooling, and a built-in MCP server for coding agents. MIT licensed. (★ 1,695)
 - **[gofiber/fiber](https://github.com/gofiber/fiber)** — Express, but in Go — a fast web framework inspired by Express, aimed at REST APIs and web services with familiar ergonomics for Node developers. MIT licensed. (★ 40,498)
 - **[twbs/bootstrap](https://github.com/twbs/bootstrap)** — The classic HTML/CSS/JS framework for responsive, mobile-first websites — grids, components, and utilities a generation of sites was built on, still actively shipped after 15 years. MIT licensed. (★ 175,260)
+- **[anomalyco/rune](https://github.com/anomalyco/rune)** — A native UI framework in Rust for desktop-style interfaces that run directly on the operating system rather than in a browser — 14k stars in its first two months. MIT licensed. (★ 14,363)
 
 ## Learning & Education
 
@@ -512,6 +516,7 @@ The antivirus for the skills gold rush. NVIDIA's scanner detects prompt injectio
 - **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** — A local-first AI notepad for private meetings — bot-free, local SQLite, bring your own key; a native Rust/GPUI alternative to Granola. MIT licensed. (★ 10,288)
 - **[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** — A modern task manager and system monitor for Windows, built with Rust and GPUI Kit — a native, GPU-accelerated alternative to the stock Task Manager. AGPL-3.0 licensed. (★ 25,519)
 - **[immich-app/immich](https://github.com/immich-app/immich)** — A high-performance self-hosted photo and video management solution — your own Google Photos, on your own server, with mobile apps and backup. AGPL-3.0 licensed. (★ 121,989)
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** — The community prompt library formerly known as Awesome ChatGPT Prompts, now a full self-hostable site to share, discover, and collect prompts — run your own private prompt hub. MIT code + CC0 prompt content. (★ 180,800)
 
 ## Data, Scraping & Infrastructure
 
